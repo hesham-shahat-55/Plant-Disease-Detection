@@ -27,6 +27,7 @@ Plant Disease Detection is a deep-learning project that classifies plant leaf im
 The notebook expects the PlantVillage dataset at:
 
 `/content/drive/MyDrive/Plant_Disease_Detection/dataset/PlantVillage`
+https://drive.google.com/drive/folders/1H7DJFVrzglNMbkAnUx1YpY4BujGpnKqi?usp=drive_link
 
 The code selects up to 200 images per class (limited by the smallest class), then performs a stratified 80/10/10 train-validation-test split. The exact number of classes and images depends on the dataset version available when the notebook is run.
 
@@ -51,7 +52,7 @@ The code selects up to 200 images per class (limited by the smallest class), the
 ## Getting Started
 
 ### 1. Open the notebook
-Open `Plant_Disease_Detection(1).ipynb` in Google Colab.
+Open `Plant_Disease_Detection.ipynb` in Google Colab.
 
 ### 2. Prepare Google Drive
 The notebook mounts Google Drive. Place the PlantVillage dataset in the directory shown in the Dataset section, preserving its class-folder structure.
@@ -101,5 +102,6 @@ The dataset and generated model files are not included in this repository layout
 - Prediction confidence is the model's softmax score; it should not be interpreted as a guarantee that a diagnosis is correct.
 - This project is an image-classification demonstration and should not replace expert agricultural assessment.
 
-## Author
-Add your name and contact or GitHub profile here.
+## Authors
+Hesham Shahat
+Mina Danial
