@@ -103,5 +103,5 @@ The dataset and generated model files are not included in this repository layout
 - This project is an image-classification demonstration and should not replace expert agricultural assessment.
 
 ## Authors
-Hesham Shahat
+Hesham Shahat , 
 Mina Danial
