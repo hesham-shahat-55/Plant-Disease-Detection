@@ -80,21 +80,6 @@ The notebook evaluates the selected model on the test set and displays:
 
 No fixed accuracy value is stated here because the result is produced when the notebook is run.
 
-## Repository Structure
-A suggested repository layout:
-
-```text
-Plant-Disease-Detection/
-├── Plant_Disease_Detection(1).ipynb
-├── README.md
-├── dataset/
-│   └── PlantVillage/
-├── models/
-├── results/
-└── requirements.txt
-```
-
-The dataset and generated model files are not included in this repository layout by default; add them separately if appropriate and permitted.
 
 ## Notes
 - The notebook currently uses Google Drive paths. Update `DATASET_PATH` and `MODEL_PATH` if your folder locations differ.
